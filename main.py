@@ -31,7 +31,7 @@ def view_books():
     cursor.execute("SELECT * FROM books")
     rows = cursor.fetchall()
     if not rows:
-        print("📂 No books available.")
+        print(" No books available.")
     else:
         for row in rows:
             print(row)
